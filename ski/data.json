@@ -25,8 +25,9 @@
       "name": "Betulle 3 bilocale",
       "price": 36000,
       "mq": 31,
-      "url": null,
-      "verified": false
+      "url": "https://www.casa.it/immobili/55044774/",
+      "verified": true,
+      "evidence": "accesso diretto alle piste da sci"
     },
     {
       "id": 4,
@@ -43,8 +44,9 @@
       "name": "Betulle 3 garage",
       "price": 54000,
       "mq": 40,
-      "url": null,
-      "verified": false
+      "url": "https://www.subito.it/appartamenti/splendido-bilocale-con-accesso-diretto-alle-piste-cuneo-625864846.htm",
+      "verified": true,
+      "evidence": "Accesso diretto alle piste."
     },
     {
       "id": 6,
@@ -62,7 +64,8 @@
       "price": 137000,
       "mq": 50,
       "url": "https://www.immobiliare.it/annunci/127865842/",
-      "verified": false
+      "verified": true,
+      "evidence": "Accesso diretto alle piste da sci dallo stesso condominio."
     },
     {
       "id": 8,
@@ -90,6 +93,26 @@
       "mq": 45,
       "url": null,
       "verified": false
+    },
+    {
+      "id": 11,
+      "area": "Artesina",
+      "name": "Betulle 2 monolocale",
+      "price": 15000,
+      "mq": 18,
+      "url": "https://www.casa.it/immobili/54915849/",
+      "evidence": "accesso diretto alle piste da sci",
+      "verified": true
+    },
+    {
+      "id": 12,
+      "area": "Artesina",
+      "name": "Betulla 2 bilocale",
+      "price": 42000,
+      "mq": 38,
+      "url": "https://www.immobiliare.it/annunci/135140867/",
+      "evidence": "Dallo ski box del piano terreno è possibile accedere direttamente alle piste con gli sci ai piedi.",
+      "verified": true
     }
   ]
 }
