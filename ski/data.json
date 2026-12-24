@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "id": 1,
+      "area": "Artesina",
+      "name": "Betulle 3 monolocale",
+      "price": 27000,
+      "mq": 29,
+      "url": null,
+      "verified": false
+    },
+    {
+      "id": 2,
+      "area": "Artesina",
+      "name": "Rododendri 3 rif. 20",
+      "price": 29500,
+      "mq": null,
+      "url": null,
+      "verified": false
+    },
+    {
+      "id": 3,
+      "area": "Artesina",
+      "name": "Betulle 3 bilocale",
+      "price": 36000,
+      "mq": 31,
+      "url": null,
+      "verified": false
+    },
+    {
+      "id": 4,
+      "area": "Artesina",
+      "name": "Rododendri 3 rif. 51",
+      "price": 49500,
+      "mq": null,
+      "url": null,
+      "verified": false
+    },
+    {
+      "id": 5,
+      "area": "Artesina",
+      "name": "Betulle 3 garage",
+      "price": 54000,
+      "mq": 40,
+      "url": null,
+      "verified": false
+    },
+    {
+      "id": 6,
+      "area": "Prato Nevoso",
+      "name": "Galassia Apartments",
+      "price": 61200,
+      "mq": 34,
+      "url": null,
+      "verified": false
+    },
+    {
+      "id": 7,
+      "area": "Prato Nevoso",
+      "name": "Via Capricorno",
+      "price": 137000,
+      "mq": 50,
+      "url": "https://www.immobiliare.it/annunci/127865842/",
+      "verified": false
+    },
+    {
+      "id": 8,
+      "area": "Prato Nevoso",
+      "name": "Via Capricorno 10",
+      "price": 180000,
+      "mq": 60,
+      "url": null,
+      "verified": false
+    },
+    {
+      "id": 9,
+      "area": "Limonetto",
+      "name": "Via Rocca dell’Abisso",
+      "price": 250000,
+      "mq": 63,
+      "url": null,
+      "verified": false
+    },
+    {
+      "id": 10,
+      "area": "Prato Nevoso",
+      "name": "Borgo Stalle Lunghe",
+      "price": 260000,
+      "mq": 45,
+      "url": null,
+      "verified": false
+    }
+  ]
+}
