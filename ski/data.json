@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "items": [
     {
       "id": 1,
@@ -8,7 +8,8 @@
       "price": 27000,
       "mq": 29,
       "url": null,
-      "verified": false
+      "verified": false,
+      "status": "Archivio fuori zona"
     },
     {
       "id": 2,
@@ -17,7 +18,8 @@
       "price": 29500,
       "mq": null,
       "url": null,
-      "verified": false
+      "verified": false,
+      "status": "Archivio fuori zona"
     },
     {
       "id": 3,
@@ -26,8 +28,9 @@
       "price": 36000,
       "mq": 31,
       "url": "https://www.casa.it/immobili/55044774/",
-      "verified": true,
-      "evidence": "accesso diretto alle piste da sci"
+      "verified": false,
+      "evidence": "accesso diretto alle piste da sci",
+      "status": "Archivio fuori zona"
     },
     {
       "id": 4,
@@ -36,7 +39,8 @@
       "price": 49500,
       "mq": null,
       "url": null,
-      "verified": false
+      "verified": false,
+      "status": "Archivio fuori zona"
     },
     {
       "id": 5,
@@ -45,8 +49,9 @@
       "price": 54000,
       "mq": 40,
       "url": "https://www.subito.it/appartamenti/splendido-bilocale-con-accesso-diretto-alle-piste-cuneo-625864846.htm",
-      "verified": true,
-      "evidence": "Accesso diretto alle piste."
+      "verified": false,
+      "evidence": "Accesso diretto alle piste.",
+      "status": "Archivio fuori zona"
     },
     {
       "id": 6,
@@ -55,7 +60,8 @@
       "price": 61200,
       "mq": 34,
       "url": null,
-      "verified": false
+      "verified": false,
+      "status": "Da verificare"
     },
     {
       "id": 7,
@@ -65,7 +71,13 @@
       "mq": 50,
       "url": "https://www.immobiliare.it/annunci/127865842/",
       "verified": true,
-      "evidence": "Accesso diretto alle piste da sci dallo stesso condominio."
+      "evidence": "Accesso diretto alle piste da sci dallo stesso condominio.",
+      "status": "Ammesso",
+      "score": 76,
+      "km": 136.4,
+      "minutes": 101,
+      "beds": 6,
+      "garage": "Opzionale"
     },
     {
       "id": 8,
@@ -74,7 +86,8 @@
       "price": 180000,
       "mq": 60,
       "url": null,
-      "verified": false
+      "verified": false,
+      "status": "Da verificare"
     },
     {
       "id": 9,
@@ -82,8 +95,11 @@
       "name": "Via Rocca dell’Abisso",
       "price": 250000,
       "mq": 63,
-      "url": null,
-      "verified": false
+      "url": "https://www.idealista.it/immobile/32875911/",
+      "verified": false,
+      "status": "Da verificare",
+      "evidence": "Accesso Diretto alle Piste",
+      "notes": "Prezzo descrizione 280000; verificare percorso e distanza"
     },
     {
       "id": 10,
@@ -92,7 +108,8 @@
       "price": 260000,
       "mq": 45,
       "url": null,
-      "verified": false
+      "verified": false,
+      "status": "Da verificare"
     },
     {
       "id": 11,
@@ -102,7 +119,8 @@
       "mq": 18,
       "url": "https://www.casa.it/immobili/54915849/",
       "evidence": "accesso diretto alle piste da sci",
-      "verified": true
+      "verified": false,
+      "status": "Archivio fuori zona"
     },
     {
       "id": 12,
@@ -112,7 +130,115 @@
       "mq": 38,
       "url": "https://www.immobiliare.it/annunci/135140867/",
       "evidence": "Dallo ski box del piano terreno è possibile accedere direttamente alle piste con gli sci ai piedi.",
-      "verified": true
+      "verified": false,
+      "status": "Archivio fuori zona"
+    },
+    {
+      "id": 13,
+      "area": "Prato Nevoso",
+      "name": "Galassia 65 mq",
+      "price": 104000,
+      "mq": 65,
+      "url": "https://www.casa.it/immobili/54910187/",
+      "evidence": "situato a bordo piste per raggiungere in pochi metri le piste da Sci con accesso diretto",
+      "verified": true,
+      "status": "Ammesso",
+      "score": 78,
+      "km": 136.4,
+      "minutes": 101
+    },
+    {
+      "id": 14,
+      "area": "Prato Nevoso",
+      "name": "Galassia 35 mq",
+      "price": 57000,
+      "mq": 35,
+      "url": "https://www.immobiliare.it/annunci/91916002/",
+      "verified": false,
+      "status": "Da verificare",
+      "notes": "Ultimo aggiornamento 2021"
+    },
+    {
+      "id": 15,
+      "area": "Limone 1400",
+      "name": "Galaxy 9V03",
+      "price": 910000,
+      "mq": 150,
+      "url": "https://www.limonehomes.com/i-2732-vendita-villa-limone-piemonte/",
+      "verified": false,
+      "status": "Venduto"
+    },
+    {
+      "id": 16,
+      "area": "Limone 1400",
+      "name": "Galaxy 9V04",
+      "price": 950000,
+      "mq": 170,
+      "url": "https://www.limonehomes.com/i-2733-vendita-villa-limone-piemonte/",
+      "verified": false,
+      "status": "Venduto"
+    }
+  ],
+  "history": [
+    {
+      "id": 1,
+      "date": "2026-12-24",
+      "price": 27000
+    },
+    {
+      "id": 2,
+      "date": "2026-12-24",
+      "price": 29500
+    },
+    {
+      "id": 3,
+      "date": "2026-12-24",
+      "price": 36000
+    },
+    {
+      "id": 4,
+      "date": "2026-12-24",
+      "price": 49500
+    },
+    {
+      "id": 5,
+      "date": "2026-12-24",
+      "price": 54000
+    },
+    {
+      "id": 6,
+      "date": "2026-12-24",
+      "price": 61200
+    },
+    {
+      "id": 7,
+      "date": "2026-12-24",
+      "price": 137000
+    },
+    {
+      "id": 8,
+      "date": "2026-12-24",
+      "price": 180000
+    },
+    {
+      "id": 9,
+      "date": "2026-12-24",
+      "price": 250000
+    },
+    {
+      "id": 10,
+      "date": "2026-12-24",
+      "price": 260000
+    },
+    {
+      "id": 11,
+      "date": "2026-12-24",
+      "price": 15000
+    },
+    {
+      "id": 12,
+      "date": "2026-12-24",
+      "price": 42000
     }
   ]
 }
