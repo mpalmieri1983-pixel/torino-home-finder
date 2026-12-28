@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-28",
   "rows": [
     [
       "T001",
@@ -341,6 +341,39 @@
       null,
       "Verificare disponibilità e conformità",
       "ATTIVO"
+    ],
+    [
+      "T032",
+      "San Salvario",
+      "Via Ormea 14",
+      43,
+      98000,
+      "https://www.immobiliare.it/annunci/135269363/",
+      null,
+      "Libero subito e abitabile dichiarati; piena proprietà, 2° piano senza ascensore, cortile interno, €50/mese di condominio. Verifica online 28/12/2026; disponibilità reale e percorso serale da confermare.",
+      "ATTIVO"
+    ],
+    [
+      "T033",
+      "San Salvario",
+      "Via Principe Tommaso 22",
+      64,
+      79000,
+      "https://www.immobiliare.it/annunci/135990979/",
+      null,
+      "Segnalazione 28/12/2026; 2 locali, 1 bagno. Scheda bloccata dal sito: prima verifica inconcludente 28/12; condizioni, piena proprietà e libertà al rogito da confermare.",
+      "DA VERIFICARE"
+    ],
+    [
+      "T034",
+      "San Salvario",
+      "Via Nizza 155",
+      24,
+      65000,
+      "https://www.caasa.it/piemonte/torino/torino/vendita-6651c4c8-opinione.html",
+      null,
+      "Monolocale a piano terra in cortile, libero dichiarato dall'agenzia; vicino metro Carducci. Verificare condizioni, conformità e piena proprietà; scheda aggregata individuale verificata 28/12/2026.",
+      "DA VERIFICARE"
     ]
   ]
 }
