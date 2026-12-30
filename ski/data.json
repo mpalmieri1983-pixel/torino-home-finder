@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-30",
   "items": [
     {
       "id": 1,
@@ -177,6 +177,19 @@
       "url": "https://www.limonehomes.com/i-2733-vendita-villa-limone-piemonte/",
       "verified": false,
       "status": "Venduto"
+    },
+    {
+      "id": 17,
+      "area": "Limonetto",
+      "name": "Via Rocca dell’Abisso 45",
+      "price": 149000,
+      "mq": 70,
+      "url": "https://www.casa.it/immobili/55222110/",
+      "verified": false,
+      "status": "Da verificare",
+      "evidence": "Annuncio indicizzato: ingresso delle piste di Limonetto, sci ai piedi.",
+      "garage": "Posto auto coperto incluso",
+      "notes": "Casa.it e annunci speculari: 1° piano, balcone, buono stato; disponibilità attuale e tragitto sci ai piedi nei due sensi dal portone da verificare. Circa 179 km stimati dai percorsi fra centri abitati, non distanza all'indirizzo. Agenzia da riscontro indicizzato: Alpina Immobiliare. Prima verifica 30/12/2026."
     }
   ],
   "history": [
@@ -239,6 +252,11 @@
       "id": 12,
       "date": "2026-12-24",
       "price": 42000
+    },
+    {
+      "id": 17,
+      "date": "2026-12-30",
+      "price": 149000
     }
   ]
 }
